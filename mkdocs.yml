@@ -1,0 +1,125 @@
+site_name: "On Connection Wiki"
+site_description: "A knowledge base extracted from 84 episodes of On Connection, the Conversant podcast on leadership, collaboration, and human connection."
+site_url: ""
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: white
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: black
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  font:
+    text: Roboto
+    code: Roboto Mono
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - toc.follow
+    - content.tabs.link
+
+extra_css:
+  - stylesheets/custom.css
+
+plugins:
+  - search:
+      separator: '[\s\-\.]+'
+  - tags:
+      tags_file: tags.md
+
+markdown_extensions:
+  - toc:
+      permalink: "#"
+      toc_depth: 3
+  - tables
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - attr_list
+  - md_in_html
+  - pymdownx.critic
+  - pymdownx.mark
+
+nav:
+  - Home: index.md
+  - About Conversant:
+    - Mission & Philosophy: about/mission-and-philosophy.md
+  - Core Frameworks:
+    - frameworks/index.md
+    - The Cycle of Value: frameworks/cycle-of-value.md
+    - The Conversation Meter: frameworks/conversation-meter.md
+    - The Intersection Model: frameworks/intersection-model.md
+    - The Trust Model: frameworks/trust-model.md
+    - Credibility, Influence & Impact: frameworks/credibility.md
+  - The 10 Laws:
+    - ten-laws/index.md
+    - "Law #1: Teamwork": ten-laws/law-01-teamwork.md
+    - "Law #2: Listening": ten-laws/law-02-listening.md
+    - "Law #3: Connection": ten-laws/law-03-connection.md
+    - "Law #4: Authenticity": ten-laws/law-04-authenticity.md
+    - "Law #5: Presence": ten-laws/law-05-presence.md
+    - "Law #6: Inclusion": ten-laws/law-06-inclusion.md
+    - "Law #7: Resistance": ten-laws/law-07-resistance.md
+    - "Law #8: Learning": ten-laws/law-08-learning.md
+    - "Law #9: Accountability": ten-laws/law-09-accountability.md
+    - "Law #10: Appreciation": ten-laws/law-10-appreciation.md
+  - Leadership:
+    - leadership/index.md
+    - Enterprise Leadership: leadership/enterprise-leadership.md
+    - Influence & Authority: leadership/influence.md
+    - Emotional Leadership: leadership/emotional-leadership.md
+    - Love at Work: leadership/love-at-work.md
+    - Alignment vs. Agreement: leadership/alignment-vs-agreement.md
+    - How to Disagree: leadership/how-to-disagree.md
+    - How to Be Heard: leadership/how-to-be-heard.md
+    - Practicing Presence: leadership/practicing-presence.md
+    - Practicing Accuracy: leadership/practicing-accuracy.md
+  - Workplace:
+    - workplace/index.md
+    - Designing Your Time: workplace/time-design.md
+    - Joy at Work & Flow: workplace/joy-at-work.md
+    - Re-enchantment: workplace/re-enchantment.md
+    - The Great Resignation: workplace/great-resignation.md
+    - Taking Waste Out of Work: workplace/waste-reduction.md
+    - Expectations & Accountability: workplace/accountability.md
+    - Feedback & Reviews: workplace/feedback.md
+  - Diversity, Equity & Belonging:
+    - dei/index.md
+    - Inclusive Leadership Design: dei/inclusive-leadership.md
+    - DEIJB Definitions: dei/deijb-definitions.md
+    - Power Dynamics: dei/power-dynamics.md
+    - Belonging: dei/belonging.md
+    - The Multigenerational Workplace: dei/multigenerational.md
+  - Navigating Change:
+    - change/index.md
+    - Persistent Uncertainty: change/persistent-uncertainty.md
+    - Raising & Resolving Issues: change/raising-issues.md
+    - Resolving Conflict: change/resolving-conflict.md
+    - The Art of Adjustment: change/art-of-adjustment.md
+    - Leading Change: change/leading-change.md
+    - Collaborating Through Stress: change/collaborating-through-stress.md
+    - Community: change/community.md
+    - Radical Partnership: change/radical-partnership.md
+    - Choice & Commitment: change/choice-commitment.md
+  - Strategy:
+    - strategy/index.md
+    - The Future of Work: strategy/future-of-work.md
+    - Strategic Planning & Decision Making: strategy/strategic-planning.md
+    - Why Gather: strategy/gatherings.md
+    - Safety Culture: strategy/safety-culture.md
+  - Episode Guide: episodes/index.md
+  - Tags: tags.md
