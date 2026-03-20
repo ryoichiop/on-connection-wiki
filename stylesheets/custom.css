@@ -1,0 +1,280 @@
+/* ============================================
+   ON CONNECTION WIKI — Wikipedia-Inspired Theme
+   ============================================ */
+
+/* --- Typography & Layout --- */
+
+:root {
+  --wiki-max-width: 820px;
+  --wiki-serif: "Georgia", "Times New Roman", serif;
+  --wiki-sans: "Helvetica Neue", "Segoe UI", Roboto, Arial, sans-serif;
+  --wiki-bg: #ffffff;
+  --wiki-bg-alt: #f8f9fa;
+  --wiki-border: #a2a9b1;
+  --wiki-border-light: #e0e0e0;
+  --wiki-link: #0645ad;
+  --wiki-link-visited: #0b0080;
+  --wiki-text: #202122;
+  --wiki-text-muted: #54595d;
+  --wiki-accent: #3366cc;
+}
+
+[data-md-color-scheme="slate"] {
+  --wiki-bg: #1e1e1e;
+  --wiki-bg-alt: #2a2a2a;
+  --wiki-border: #555;
+  --wiki-border-light: #3a3a3a;
+  --wiki-link: #6b9eff;
+  --wiki-link-visited: #9a8fff;
+  --wiki-text: #e0e0e0;
+  --wiki-text-muted: #999;
+  --wiki-accent: #6b9eff;
+}
+
+/* Content column width */
+.md-content__inner {
+  max-width: var(--wiki-max-width);
+}
+
+/* Headings: serif */
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4 {
+  font-family: var(--wiki-serif);
+  color: var(--wiki-text);
+  font-weight: 400;
+}
+
+.md-typeset h1 {
+  font-size: 1.95em;
+  border-bottom: 1px solid var(--wiki-border-light);
+  padding-bottom: 0.25em;
+  margin-bottom: 0.5em;
+}
+
+.md-typeset h2 {
+  font-size: 1.45em;
+  border-bottom: 1px solid var(--wiki-border-light);
+  padding-bottom: 0.2em;
+  margin-top: 1.6em;
+}
+
+.md-typeset h3 {
+  font-size: 1.15em;
+  margin-top: 1.3em;
+}
+
+/* Body: clean sans-serif */
+.md-typeset {
+  font-family: var(--wiki-sans);
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: var(--wiki-text);
+}
+
+/* Links: Wikipedia blue */
+.md-typeset a {
+  color: var(--wiki-link);
+  text-decoration: none;
+}
+
+.md-typeset a:visited {
+  color: var(--wiki-link-visited);
+}
+
+.md-typeset a:hover {
+  text-decoration: underline;
+}
+
+/* Paragraphs: generous spacing */
+.md-typeset p {
+  margin-bottom: 0.85em;
+}
+
+/* --- Lead Summary --- */
+.md-typeset p:first-of-type {
+  font-size: 0.96rem;
+  line-height: 1.7;
+}
+
+/* --- Infobox --- */
+.md-typeset .admonition.infobox,
+.md-typeset details.infobox {
+  float: right;
+  width: 280px;
+  margin: 0 0 1em 1.5em;
+  border: 1px solid var(--wiki-border);
+  border-radius: 2px;
+  font-size: 0.82rem;
+  background: var(--wiki-bg-alt);
+  box-shadow: none;
+}
+
+.md-typeset .admonition.infobox .admonition-title,
+.md-typeset details.infobox summary {
+  background: var(--wiki-border-light);
+  border-bottom: 1px solid var(--wiki-border);
+  font-family: var(--wiki-serif);
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-align: center;
+  padding: 0.5em;
+}
+
+.md-typeset .infobox table {
+  width: 100%;
+  margin: 0;
+  font-size: 0.82rem;
+}
+
+.md-typeset .infobox table th {
+  width: 35%;
+  text-align: right;
+  padding-right: 0.6em;
+  font-weight: 600;
+  color: var(--wiki-text-muted);
+  vertical-align: top;
+}
+
+.md-typeset .infobox table td {
+  vertical-align: top;
+}
+
+/* --- Breadcrumbs --- */
+.wiki-breadcrumbs {
+  font-size: 0.78rem;
+  color: var(--wiki-text-muted);
+  margin-bottom: 0.3em;
+  font-family: var(--wiki-sans);
+}
+
+.wiki-breadcrumbs a {
+  color: var(--wiki-text-muted);
+}
+
+.wiki-breadcrumbs a:hover {
+  color: var(--wiki-link);
+}
+
+.wiki-breadcrumbs .sep {
+  margin: 0 0.3em;
+}
+
+/* --- See Also section --- */
+.md-typeset .see-also-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.5em;
+  margin: 0.6em 0 1em;
+}
+
+.md-typeset .see-also-item {
+  padding: 0.6em 0.8em;
+  border-left: 3px solid var(--wiki-accent);
+  background: var(--wiki-bg-alt);
+  border-radius: 0 3px 3px 0;
+  font-size: 0.88rem;
+}
+
+.md-typeset .see-also-item a {
+  font-weight: 600;
+}
+
+/* --- Tables: Wikipedia style --- */
+.md-typeset table:not(.headerless):not(.infobox table) {
+  border-collapse: collapse;
+  border: 1px solid var(--wiki-border-light);
+  width: 100%;
+}
+
+.md-typeset table:not(.headerless) th {
+  background: var(--wiki-bg-alt);
+  border: 1px solid var(--wiki-border-light);
+  padding: 0.5em 0.8em;
+  font-weight: 600;
+  text-align: left;
+}
+
+.md-typeset table:not(.headerless) td {
+  border: 1px solid var(--wiki-border-light);
+  padding: 0.5em 0.8em;
+}
+
+/* --- Blockquotes: styled for key quotes --- */
+.md-typeset blockquote {
+  border-left: 3px solid var(--wiki-accent);
+  padding: 0.5em 1em;
+  margin: 1em 0;
+  background: var(--wiki-bg-alt);
+  font-style: italic;
+  color: var(--wiki-text-muted);
+}
+
+.md-typeset blockquote p {
+  margin: 0.3em 0;
+}
+
+/* --- Category portal cards (home page) --- */
+.md-typeset .category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1em;
+  margin: 1.2em 0;
+}
+
+.md-typeset .category-card {
+  border: 1px solid var(--wiki-border-light);
+  border-radius: 3px;
+  padding: 1em;
+  background: var(--wiki-bg-alt);
+  transition: border-color 0.15s;
+}
+
+.md-typeset .category-card:hover {
+  border-color: var(--wiki-accent);
+}
+
+.md-typeset .category-card h3 {
+  margin: 0 0 0.3em;
+  font-size: 1em;
+  border: none;
+  padding: 0;
+}
+
+.md-typeset .category-card p {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--wiki-text-muted);
+}
+
+.md-typeset .category-card .count {
+  font-size: 0.75rem;
+  color: var(--wiki-text-muted);
+  margin-top: 0.4em;
+  display: block;
+}
+
+/* --- Responsive: collapse infobox on mobile --- */
+@media (max-width: 768px) {
+  .md-typeset .admonition.infobox,
+  .md-typeset details.infobox {
+    float: none;
+    width: 100%;
+    margin: 0 0 1em 0;
+  }
+}
+
+/* --- Subtle TOC sidebar --- */
+.md-sidebar--secondary .md-sidebar__scrollwrap {
+  font-size: 0.78rem;
+}
+
+/* --- Footer note styling --- */
+.md-typeset .sources-footer {
+  border-top: 1px solid var(--wiki-border-light);
+  margin-top: 2em;
+  padding-top: 0.8em;
+  font-size: 0.82rem;
+  color: var(--wiki-text-muted);
+}
